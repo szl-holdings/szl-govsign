@@ -17,6 +17,10 @@ The Kernel Hub card is `hf/kernel-card.md`, published by the `hf-kernel-publish`
 [Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub organization](https://github.com/szl-holdings)
 <!-- /szl:header -->
 
+## Scope and data boundary
+
+Clinical scope and accepted data are UNKNOWN. The excerpt does not establish whether the repository is non-clinical, whether patient data or PHI are accepted, or whether it is synthetic-only.
+
 ## What it is / is NOT
 
 - Hub `model.joblib` is **QUARANTINED** executable serialization. Do not `joblib.load` it. GitHub source is the approved path.
@@ -40,6 +44,15 @@ checks do not establish physical measurement truth, and the general-purpose
 The Kernel Hub repository [`kernels/SZLHOLDINGS/szl-govsign`](https://huggingface.co/kernels/SZLHOLDINGS/szl-govsign)
 is built from `torch-ext/szl_govsign/` in this repository and is written only by the
 `hf-kernel-publish` workflow (see below).
+
+## What this is NOT
+
+- The software kernel is not trained weights.
+- It is not a CUDA bench.
+- Λ is Conjecture 1, never a theorem.
+- The governance checks do not establish physical measurement truth.
+- The general-purpose `attest()` function does not certify arbitrary caller-supplied predicates.
+- The Hub `model.joblib` is QUARANTINED executable serialization and must not be loaded with `joblib.load`.
 
 ```python
 # pip install "kernels>=0.17.2" torch cryptography
